@@ -1,6 +1,12 @@
+import sys
+
 from stats import chars_dict_to_sorted_list, count_letters, get_num_words
 
-bookname = "books/frankenstein.txt"
+if len(sys.argv) < 2:
+    print("Usage: python3 main.py <path_to_book>")
+    sys.exit(1)
+
+bookname = sys.argv[1]
 
 def get_book_text(path_to_file):
     with open(path_to_file) as f:
