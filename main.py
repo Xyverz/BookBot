@@ -5,6 +5,7 @@ def get_book_text(path_to_file):
 
 def main():
     book = get_book_text("books/frankenstein.txt")
-    print(book)
+    words = book.split()
+    print(f"Found {len(words)} total words")
 
 main()
